@@ -7,6 +7,8 @@ BioInspired Processing (BIP)**, Guápiles, Costa Rica.
 > *Adaptive Retrieval for Biodiversity Question Answering Using Plinian Core Semantic Categories.*
 > IEEE BIP 2026.
 
+🏆 **Best Oral Presentation Award** at IEEE BIP 2026.
+
 ## Overview
 
 Biodiversity questions differ in what they need. *"What does* Cryptoses choloepi *do for
