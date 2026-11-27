@@ -5,7 +5,7 @@ BioInspired Processing (BIP)**, Guápiles, Costa Rica.
 
 > J. Villegas-Murillo, P. Herrera-Arias, M. Mora-Cross, P. Hurtado-Hernández, J.-M. Maes.
 > *Adaptive Retrieval for Biodiversity Question Answering Using Plinian Core Semantic Categories.*
-> IEEE BIP 2026.
+> IEEE BIP 2026 (to appear).
 
 🏆 **Best Oral Presentation Award** at IEEE BIP 2026.
 
