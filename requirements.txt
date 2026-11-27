@@ -1,0 +1,18 @@
+# Core pipeline (notebooks 01-03)
+pinecone
+openai
+anthropic
+sentence-transformers
+transformers
+accelerate
+sentencepiece
+torch
+psycopg2-binary
+pandas
+numpy
+openpyxl
+datasets
+
+# RAGAS evaluation (notebook 03, section 9) needs older pins.
+# Install them in a separate environment:
+#   pip install "openai>=1.40,<1.60" "instructor>=1.5,<2.0" "ragas>=0.2.14,<0.3"

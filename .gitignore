@@ -1,0 +1,16 @@
+# Data (not distributed, see README)
+data/
+*.xlsx
+*.csv
+
+# Generated results
+results/
+latency_*/
+
+# Secrets
+.env
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
